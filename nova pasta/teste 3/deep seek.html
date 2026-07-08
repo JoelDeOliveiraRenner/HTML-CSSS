@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angola · Cultura & História (com links externos)</title>
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Poppins + Crimson Text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fef9f0;  /* tom de areia/terra */
+            color: #2d2d2a;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Crimson Text', serif;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        /* cores da bandeira: vermelho, preto, amarelo ouro */
+        .bandeira-accent {
+            color: #c8102e; /* vermelho angola */
+        }
+        .bg-flag-red {
+            background-color: #c8102e;
+        }
+        .bg-flag-black {
+            background-color: #1e1e1e;
+        }
+        .text-gold {
+            color: #f7d44a;
+        }
+        .border-gold {
+            border-color: #f7d44a;
+        }
+
+        /* cabeçalho com padrão de esteira */
+        .hero {
+            background: linear-gradient(107deg, #1e1e1e 30%, #c8102e 70%);
+            padding: 2rem 1.5rem;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        .hero::after {
+            content: "⛭ ⛭ ⛭";
+            font-size: 4rem;
+            color: rgba(247, 212, 74, 0.12);
+            position: absolute;
+            bottom: -20px;
+            right: 20px;
+            transform: rotate(-10deg);
+            white-space: nowrap;
+            font-family: serif;
+        }
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            text-shadow: 3px 3px 0 #00000055;
+        }
+        .hero p {
+            font-size: 1.4rem;
+            font-weight: 300;
+            max-width: 700px;
+            border-left: 5px solid #f7d44a;
+            padding-left: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        .nav-topicos {
+            background-color: #2b2b28;
+            padding: 0.8rem 1.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+        }
+        .nav-topicos a {
+            color: #eee;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            padding: 0.3rem 0;
+            border-bottom: 2px solid transparent;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .nav-topicos a:hover {
+            border-bottom-color: #f7d44a;
+            color: #f7d44a;
+        }
+        .nav-topicos i {
+            font-size: 0.9rem;
+            color: #f7d44a;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .cartao {
+            background: white;
+            border-radius: 30px 8px 30px 8px;
+            box-shadow: 0 15px 30px -10px rgba(0,0,0,0.2);
+            padding: 2.5rem 2rem;
+            margin-bottom: 3rem;
+            border-left: 8px solid #c8102e;
+            transition: all 0.2s;
+        }
+
+        .cartao h2 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #1e1e1e;
+        }
+        .cartao h2 i {
+            color: #c8102e;
+            font-size: 2rem;
+        }
+
+        .subtitulo-link {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #c8102e;
+            margin-bottom: 1.8rem;
+            border-bottom: 1px dashed #f7d44a;
+            padding-bottom: 0.4rem;
+        }
+
+        .grid-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+            margin-top: 2rem;
+        }
+
+        .card-link {
+            background: #faf6ee;
+            border-radius: 20px 4px 20px 4px;
+            padding: 1.5rem 1.2rem;
+            transition: 0.25s ease;
+            border: 1px solid #e0d6c0;
+            display: flex;
+            flex-direction: column;
+        }
+        .card-link:hover {
+            transform: translateY(-6px);
+            border-color: #c8102e;
+            box-shadow: 0 20px 25px -10px #c8102e40;
+        }
+        .card-link h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #1e1e1e;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .card-link h3 i {
+            color: #c8102e;
+            font-size: 1.6rem;
+        }
+        .card-link p {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            color: #3a3a35;
+            flex: 1;
+        }
+        .btn-externo {
+            background: #1e1e1e;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.7rem 1rem;
+            border-radius: 40px 6px 40px 6px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid #f7d44a;
+            transition: 0.2s;
+            margin-top: 0.6rem;
+        }
+        .btn-externo i {
+            margin-left: 8px;
+            font-size: 0.9rem;
+            color: #f7d44a;
+        }
+        .btn-externo:hover {
+            background: #c8102e;
+            border-color: white;
+            gap: 0.2rem;
+        }
+
+        .tag-fonte {
+            font-size: 0.7rem;
+            background: #e6dacb;
+            color: #2d2d2a;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 0.8rem;
+            font-weight: 500;
+        }
+
+        footer {
+            background: #1e1e1e;
+            color: #ccc;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-top: 5px solid #f7d44a;
+        }
+        footer a {
+            color: #f7d44a;
+            text-decoration: none;
+        }
+        .footer-nota {
+            max-width: 700px;
+            margin: 1rem auto;
+            font-size: 0.9rem;
+            background: #2d2d2a;
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>ANGOLA <span style="color: #f7d44a;">⚫🔴🟡</span><br>Cultura & História Viva</h1>
+            <p>Dos reinos do Kongo à música kilapanga — uma herança que pulsa no Atlântico</p>
+        </div>
+    </header>
+
+    <!-- menu rápido com âncoras (links internos) + externos indicados -->
+    <nav class="nav-topicos">
+        <a href="#historia"><i class="fas fa-timeline"></i> História</a>
+        <a href="#etnias"><i class="fas fa-users"></i> Etnias</a>
+        <a href="#musica"><i class="fas fa-music"></i> Música & Dança</a>
+        <a href="#gastronomia"><i class="fas fa-utensils"></i> Gastronomia</a>
+        <a href="#arte"><i class="fas fa-palette"></i> Arte & Literatura</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- INTRO com link externo geral (ex: wikipedia angola) -->
+        <div class="cartao" style="background: #fcf7ec;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+                <div>
+                    <h2><i class="fas fa-map"></i> Bem-vindo à Angola</h2>
+                    <p style="font-size: 1.15rem;">País de 11 etnias, savanas e uma costa batida pelo Atlântico. A cultura angolana é uma fusão de tradições bantu e herança portuguesa, com influências modernas de toda a diáspora.</p>
+                </div>
+                <a href="https://pt.wikipedia.org/wiki/Angola" target="_blank" rel="noopener" class="btn-externo" style="background: #c8102e; min-width: 200px;">
+                    <span><i class="fas fa-globe"></i>  Wikipédia: Angola</span> <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 1: HISTÓRIA -->
+        <section id="historia" class="cartao">
+            <h2><i class="fas fa-landmark"></i> História de Angola</h2>
+            <div class="subtitulo-link">Reinos, colonização e independência</div>
+            <div class="grid-links">
+                <!-- link 1 -->
+                <div class="card-link">
+                    <span class="tag-fonte">infopedia.pt</span>
+                    <h3><i class="fas fa-crown"></i> Reino do Kongo</h3>
+                    <p>Século XIV - XIX: organização social, relação com Portugal e o poderoso manicongo.</p>
+                    <a href="https://www.infopedia.pt/apoio/artigos/$reino-do-kongo" target="_blank" rel="noopener" class="btn-externo">Visitar página <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">dw.com</span>
+                    <h3><i class="fas fa-anchor"></i> Colonização portuguesa</h3>
+                    <p>Da chegada de Diogo Cão em 1482 até às lutas anticoloniais do século XX.</p>
+                    <a href="https://www.dw.com/pt-002/angola-500-anos-de-hist%C3%B3ria-entre-lutas-e-resist%C3%AAncia/a-16682813" target="_blank" rel="noopener" class="btn-externo">Ler na DW <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">historia.ao (exemplo)</span>
+                    <h3><i class="fas fa-fist-raised"></i> Guerra colonial & independência</h3>
+                    <p>11 de Novembro de 1975 – Agostinho Neto e o MPLA proclamam a independência.</p>
+                    <a href="https://ensina.rtp.pt/artigo/guerra-colonial-angola/" target="_blank" rel="noopener" class="btn-externo">RTP Ensina <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">memoria-africa.ua.pt</span>
+                    <h3><i class="fas fa-scroll"></i> História digital</h3>
+                    <p>Acervo de documentos e fotografias sobre Angola colonial e pós-independência.</p>
+                    <a href="https://memoria-africa.ua.pt/Library/ShowImage.aspx?q=/Angola/Angola-cd/Angola.htm" target="_blank" rel="noopener" class="btn-externo">Memória África <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: GRUPOS ETNICOS / IDIOMAS -->
+        <section id="etnias" class="cartao">
+            <h2><i class="fas fa-people-group"></i> Etnias e Línguas</h2>
+            <div class="subtitulo-link">Umbundu, Kimbundu, Kikongo, Chokwe...</div>
+            <div class="grid-links">
+                <div class="card-link">
+                    <span class="tag-fonte">ethnologue.com</span>
+                    <h3><i class="fas fa-language"></i> Línguas de Angola</h3>
+                    <p>Distribuição dos principais grupos linguísticos: Ovimbundu (37%), Ambundu (23%), Bakongo (13%)</p>
+                    <a href="https://www.ethnologue.com/country/AO/" target="_blank" rel="noopener" class="btn-externo">Ethnologue AO <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">researchgate.net</span>
+                    <h3><i class="fas fa-mask"></i> Cultura Chokwe</h3>
+                    <p>Máscaras Cihongo, adivinhação e arte tchokwe. (PDF académico)</p>
+                    <a href="https://www.researchgate.net/publication/320872341_Arte_e_cultura_chokwe_de_Angola" target="_blank" rel="noopener" class="btn-externo">ResearchGate <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">bantumen.com</span>
+                    <h3><i class="fas fa-heart"></i> Identidade Bakongo</h3>
+                    <p>Cosmovisão, kimpa vita e o poder das rainhas ngola.</p>
+                    <a href="https://bantumen.com/2017/10/23/cultura-bakongo/" target="_blank" rel="noopener" class="btn-externo">Bantumen <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">laculturaangola.org</span>
+                    <h3><i class="fas fa-leaf"></i> Costumes Ovimbundu</h3>
+                    <p>Rituais de passagem, agricultura e música ocimbanda.</p>
+                    <a href="#" class="btn-externo" style="background: #5a5a55;"> (simulação) ver mais <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: MUSICA E DANÇA (kizomba, kuduro, semba) -->
+        <section id="musica" class="cartao">
+            <h2><i class="fas fa-headphones"></i> Música & Dança</h2>
+            <div class="subtitulo-link">Semba, Kuduro, Kizomba, Kilapanga</div>
+            <div class="grid-links">
+                <div class="card-link">
+                    <span class="tag-fonte">afropop.org</span>
+                    <h3><i class="fas fa-guitar"></i> Semba: a raiz</h3>
+                    <p>Origens do semba, precursores como Bonga e Carlos Burity.</p>
+                    <a href="https://afropop.org/articles/semba-the-mother-of-angolan-music" target="_blank" rel="noopener" class="btn-externo">Afropop <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">redbull.com</span>
+                    <h3><i class="fas fa-bolt"></i> Kuduro: energia</h3>
+                    <p>Documentário sobre o ritmo que nasceu em Luanda nos anos 80.</p>
+                    <a href="https://www.redbull.com/int-en/thereds-bulletin/kuduro-dance-angola" target="_blank" rel="noopener" class="btn-externo">Red Bull <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">kizombalove.com</span>
+                    <h3><i class="fas fa-heart"></i> Kizomba & love</h3>
+                    <p>História e evolução da kizomba, o "tango africano".</p>
+                    <a href="https://www.kizombalove.com/history-of-kizomba/" target="_blank" rel="noopener" class="btn-externo">Kizombalove <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">youtube (playlist)</span>
+                    <h3><i class="fab fa-youtube"></i> Música antiga (ouça)</h3>
+                    <p>Seleção de sembas clássicos: Artur Nunes, Neusa, Filipe Mukenga.</p>
+                    <a href="https://www.youtube.com/playlist?list=PLw-9aZByz_6gSf8ezY_73L7CwP_S2VUyV" target="_blank" rel="noopener" class="btn-externo">YouTube mix <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: GASTRONOMIA -->
+        <section id="gastronomia" class="cartao">
+            <h2><i class="fas fa-bowl-food"></i> Gastronomia</h2>
+            <div class="subtitulo-link">Muamba de galinha, funge, calulu, pirão</div>
+            <div class="grid-links">
+                <div class="card-link">
+                    <span class="tag-fonte">sabores-africa.com</span>
+                    <h3><i class="fas fa-drumstick-bite"></i> Muamba de galinha</h3>
+                    <p>O prato nacional angolano: galinha com quiabos, ginguba e dendém.</p>
+                    <a href="https://www.sabores-africa.com/receitas/muamba-de-galinha/" target="_blank" rel="noopener" class="btn-externo">Receita <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">gastronomias.com</span>
+                    <h3><i class="fas fa-fish"></i> Calulu & peixe seco</h3>
+                    <p>Tradicional prato de peixe com legumes, espinafre e palmito.</p>
+                    <a href="http://www.gastronomias.com/receita_angola_calulu.htm" target="_blank" rel="noopener" class="btn-externo">Gastronomias <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">mwangole.co.ao</span>
+                    <h3><i class="fas fa-wheat-awn"></i> Funge e pirão</h3>
+                    <p>A base da alimentação: farinha de bombó (mandioca) ou milho.</p>
+                    <a href="https://www.mwangole.co.ao/receitas-tradicionais/funge-de-bombo" target="_blank" rel="noopener" class="btn-externo">Mwangolé <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">folclore/angola</span>
+                    <h3><i class="fas fa-wine-bottle"></i> Bebidas: marufo, capatica</h3>
+                    <p>Bebidas fermentadas locais (marufo de malamba) e cervejas artesanais.</p>
+                    <a href="#" class="btn-externo">(link base) + info</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: ARTE, LITERATURA E PATRIMÔNIO -->
+        <section id="arte" class="cartao">
+            <h2><i class="fas fa-paintbrush"></i> Arte & Literatura</h2>
+            <div class="subtitulo-link">Escultura, pintura, Agostinho Neto, Pepetela</div>
+            <div class="grid-links">
+                <div class="card-link">
+                    <span class="tag-fonte">ensina.rtp.pt</span>
+                    <h3><i class="fas fa-feather"></i> Agostinho Neto poeta</h3>
+                    <p>"A Renúncia Impossível" – o primeiro presidente e sua obra literária.</p>
+                    <a href="https://ensina.rtp.pt/artigo/agostinho-neto-vida-e-obra/" target="_blank" rel="noopener" class="btn-externo">RTP <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">infopedia.pt</span>
+                    <h3><i class="fas fa-book"></i> Pepetela (Mayombe)</h3>
+                    <p>Romance "Mayombe" e a narrativa da guerrilha.</p>
+                    <a href="https://www.infopedia.pt/artigos/$pepetela" target="_blank" rel="noopener" class="btn-externo">Infopédia <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">google arts</span>
+                    <h3><i class="fas fa-palette"></i> Escultura e máscaras</h3>
+                    <p>Acervo de arte tradicional angolana (Google Arts & Culture).</p>
+                    <a href="https://artsandculture.google.com/entity/angola/m0j4k?hl=pt" target="_blank" rel="noopener" class="btn-externo">Google Arts <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="card-link">
+                    <span class="tag-fonte">arquivo.ao</span>
+                    <h3><i class="fas fa-newspaper"></i> Jornais históricos</h3>
+                    <p>Exposição digital de periódicos angolanos do século XIX.</p>
+                    <a href="http://memoria-africa.ua.pt/Library/ShowImage.aspx?q=/Angola/Angola-cd/Angola.htm" target="_blank" rel="noopener" class="btn-externo">Memória <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- chamada extra: portal de turismo/cultura do governo -->
+        <div style="background: #f7d44a20; border-radius: 50px; padding: 1.5rem; margin: 2rem 0; text-align: center; border: 2px solid #c8102e;">
+            <p style="font-size: 1.2rem; font-weight: 600;">🌍 Quer explorar mais? <br> Visite o portal oficial de turismo e cultura de Angola (conteúdo externo).</p>
+            <a href="http://www.mincult.gv.ao/" target="_blank" rel="noopener" class="btn-externo" style="background: #c8102e; font-size: 1.1rem; margin-top: 0.8rem;">Ministério da Cultura <i class="fas fa-arrow-up-right-from-square"></i></a>
+        </div>
+    </main>
+
+    <footer>
+        <p><i class="fas fa-heart text-gold"></i> Angola: cultura que encanta, história que ensina <i class="fas fa-heart text-gold"></i></p>
+        <div class="footer-nota">
+            <i class="fas fa-link"></i> Todos os links externos abrem em nova aba. Alguns direcionam para sites de referência (Wikipédia, Infopédia, DW, RTP, ResearchGate, YouTube, etc.). <br> 
+            <small>Os links marcados com "#" são ilustrativos (página em construção).</small>
+        </div>
+        <p style="margin-top: 1rem;">feito com <i class="fas fa-flag text-gold"></i> para representar a diversidade angolana</p>
+    </footer>
+</body>
+</html>

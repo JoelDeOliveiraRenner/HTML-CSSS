@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #faf7f2;  /* tom suave que remete a terra */
+            color: #1e2a2e;
+            line-height: 1.5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;height: 1px;
+         }
+
+
+         .voltar-link {
+            display: inline-block;
+            margin-top: 2rem;
+            background-color: black;
+            color: white;
+            padding: 0.6rem 1.6rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            border: 1px solid black;
+            transition: 0.2s;
+        }
+            
+        
+
+            h1{
+               text-align: center;
+
+            }
+
+            .header {
+            background-color: aquamarine;
+            color: white;
+            padding: 15px;
+            border-bottom: 6px solid;
+            }
+
+            
+
+
+            .pagina-conteudo {
+            /* escondido por padrão, mostra apenas na página detalhada */
+            background: white;
+            padding: 2.5rem 2rem;
+            max-width: 1000px;
+            margin: 2rem auto;
+            border-radius: 32px;
+            
+            box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+        }
+
+        .pagina-conteudo:target {
+            display: block; /* quando âncora for clicada, mostra o conteúdo */
+        }
+
+             h2 {
+                text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #1e2a2e;
+           border-bottom: 4px solid darkorange;
+            padding-bottom: 0.7rem;
+            margin-bottom: 1.8rem;
+        }
+
+         h3 {
+            font-size: 1.5rem;
+            margin: 1.8rem 0 0.8rem;
+            color: #5e3c28;
+        }
+
+        .pagina-conteudo p {
+            margin-bottom: 1.2rem;
+            color: #2d3a40;
+            font-size: 1.08rem;
+            text-align: justify;
+            
+        }
+
+             </style>
+</head>
+<body>
+    <div id="linguagens" class="pagina-conteudo">
+        <h2>📖 Línguas de Angola</h2>
+        <p>Além do português (língua oficial), Angola possui cerca de 9 línguas nacionais reconhecidas. Kimbundo (falado em Luanda e região), Umbundo (planalto), Kikongo (norte), Cokwe (leste), Nganguela, Kwanyama… </p>
+        <h3>Expressões comuns</h3>
+        <p>"Mon'ami" (meu filho), "xiconhoca" (pessoa oportunista), "banga" (trabalho). O kimbundo e umbundo influenciam fortemente o português angolano.</p>
+        <h3>Políticas linguísticas</h3>
+        <p>Ensino bilíngue, instituto de línguas nacionais, valorização da herança bantu.</p>
+        <a href="../teste 4/index.html" class="voltar-link">← Voltar</a>
+    </div>
+
+</body>
+</html>

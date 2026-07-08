@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .conteiner {
+            width: 100%;
+            max-width: 400px;
+            padding: 0px;
+        }
+
+        .caixa-login {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .caixa-login h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .grupo-campo {
+            margin-bottom: 20px;
+        }
+
+        .grupo-campo label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .grupo-campo input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .grupo-campo input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .botao-entrar {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .botao-entrar:hover {
+            opacity: 0.9;
+        }
+
+        .links {
+            margin-top: 20px;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .links a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="conteiner">
+        <div class="caixa-login">
+            <h2>Login</h2>
+            <form action="cadastro.php" autocomplete="off">
+                <div class="grupo-campo">
+                    <label for="iemail">E-mail</label>
+                    <input type="email" id="iemail" placeholder="Digite seu e-mail" required>
+                </div>
+                
+                <div class="grupo-campo">
+                    <label for="isenha">Senha</label>
+                    <input type="password" id="isenha" placeholder="Digite sua senha" required>
+                </div>
+                
+                <button type="submit" class="botao-entrar">Entrar</button>
+                
+                <div class="links">
+                    <a href="#">Esqueceu a senha?</a>
+                    <a href="#">Criar conta</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
